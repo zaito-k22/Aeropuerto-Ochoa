@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RápidoOchoa Aeropuertos — Reservas y Estado de Vuelos</title>
+    <meta name="description" content="Reserva vuelos, consulta rutas y estado en tiempo real. Plataforma profesional para clientes, empleados y agencias.">
+    <meta name="theme-color" content="#0066cc">
+    <meta property="og:title" content="RápidoOchoa Aeropuertos">
+    <meta property="og:description" content="Reserva vuelos, consulta rutas y estado en tiempo real.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/og-image.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" sizes="32x32" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>RápidoOchoa</h1>
+                <span class="tagline">Tu viaje, nuestra prioridad</span>
+            </div>
+            <nav class="nav">
+                <a href="#home" class="nav-link active">Inicio</a>
+                <a href="#routes" class="nav-link">Rutas</a>
+                <a href="#reservations" class="nav-link">Reservas</a>
+                <a href="#about" class="nav-link">Nosotros</a>
+                <a href="#contact" class="nav-link">Contacto</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-secondary">Iniciar Sesión</button>
+                <button class="btn btn-primary">Registrarse</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">Reserva tu Vuelo de Forma Rápida y Segura</h2>
+                <p class="hero-subtitle">Sistema integral de gestión de viajes aéreos para usuarios, agencias y empleados</p>
+                
+                <!-- Search Form -->
+                <div class="search-box">
+                    <div class="search-header">
+                        <div class="search-tabs">
+                            <button class="tab-btn active">Ida y Vuelta</button>
+                            <button class="tab-btn">Solo Ida</button>
+                            <button class="tab-btn">Multidestino</button>
+                        </div>
+                    </div>
+                    
+                    <form class="search-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="origin">Origen</label>
+                                <input type="text" id="origin" placeholder="Ciudad de origen" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="destination">Destino</label>
+                                <input type="text" id="destination" placeholder="Ciudad de destino" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="departure">Fecha de Salida</label>
+                                <input type="date" id="departure" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="return">Fecha de Regreso</label>
+                                <input type="date" id="return" class="form-input">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="passengers">Pasajeros</label>
+                                <select id="passengers" class="form-input">
+                                    <option>1 Pasajero</option>
+                                    <option>2 Pasajeros</option>
+                                    <option>3 Pasajeros</option>
+                                    <option>4+ Pasajeros</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="class">Clase</label>
+                                <select id="class" class="form-input">
+                                    <option>Económica</option>
+                                    <option>Ejecutiva</option>
+                                    <option>Primera Clase</option>
+                                </select>
+                            </div>
+                            <div class="form-group form-group-btn">
+                                <button type="submit" class="btn btn-search">Buscar Vuelos</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Roles Section -->
+    <section class="roles" id="reservations">
+        <div class="container">
+            <h2 class="section-title">Acceso por Roles</h2>
+            <div class="roles-grid">
+                <div class="role-card">
+                    <div class="role-header">
+                        <h3>Cliente / Usuario</h3>
+                    </div>
+                    <ul class="role-features">
+                        <li>✓ Registro en el sistema</li>
+                        <li>✓ Consulta de rutas disponibles</li>
+                        <li>✓ Reserva de vuelos y asientos</li>
+                        <li>✓ Múltiples medios de pago</li>
+                        <li>✓ Descuentos especiales</li>
+                        <li>✓ Modificación de reservas</li>
+                        <li>✓ Notificaciones automáticas</li>
+                    </ul>
+                    <button class="btn btn-role">Acceder como Cliente</button>
+                </div>
+                
+                <div class="role-card role-card-highlight">
+                    <div class="role-header">
+                        <h3>Empleado / Admin</h3>
+                    </div>
+                    <ul class="role-features">
+                        <li>✓ Confirmación de registros</li>
+                        <li>✓ Gestión de empleados</li>
+                        <li>✓ Procesamiento de pagos</li>
+                        <li>✓ Consulta de horarios</li>
+                        <li>✓ Control de vuelos</li>
+                        <li>✓ Administración del sistema</li>
+                        <li>✓ Reportes y estadísticas</li>
+                    </ul>
+                    <button class="btn btn-role">Acceder como Empleado</button>
+                </div>
+                
+                <div class="role-card">
+                    <div class="role-header">
+                        <h3>Agencia de Viajes</h3>
+                    </div>
+                    <ul class="role-features">
+                        <li>✓ Integración API</li>
+                        <li>✓ Consulta de rutas</li>
+                        <li>✓ Reservas corporativas</li>
+                        <li>✓ Pagos centralizados</li>
+                        <li>✓ Modificaciones masivas</li>
+                        <li>✓ Gestión de clientes</li>
+                        <li>✓ Reportes personalizados</li>
+                    </ul>
+                    <button class="btn btn-role">Acceder como Agencia</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="routes">
+        <div class="container">
+            <h2 class="section-title">Características del Sistema</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-user"></i></div>
+                    <h3>Para Clientes</h3>
+                    <p>Registro, reserva de vuelos, selección de asientos, múltiples medios de pago y gestión de reservas</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-briefcase"></i></div>
+                    <h3>Para Empleados</h3>
+                    <p>Confirmación de registros, gestión de horarios, administración de reservas y control de operaciones</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-building"></i></div>
+                    <h3>Para Agencias</h3>
+                    <p>Integración API, consulta de rutas, reservas masivas y gestión de clientes corporativos</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-link"></i></div>
+                    <h3>Sistemas Aliados</h3>
+                    <p>Intercambio de rutas, integración con aeropuertos y aerolíneas aliadas en tiempo real</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Seguridad</h3>
+                    <p>Protección de datos personales, transacciones seguras y cumplimiento de normativas</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3>Alto Rendimiento</h3>
+                    <p>Soporte para múltiples usuarios concurrentes con tiempos de respuesta menores a 3 segundos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Integration Section -->
+    <section class="integration" id="about">
+        <div class="container">
+            <h2 class="section-title">Integración con Sistemas Externos</h2>
+            <div class="integration-grid">
+                <div class="integration-card">
+                    <h3>Aeropuertos</h3>
+                    <p>Recepción de información de rutas en tiempo real</p>
+                </div>
+                <div class="integration-card">
+                    <h3>Aerolíneas Aliadas</h3>
+                    <p>Intercambio y gestión de rutas compartidas</p>
+                </div>
+                <div class="integration-card">
+                    <h3>Sistemas Globales</h3>
+                    <p>Notificación y confirmación de reservas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>RápidoOchoa</h3>
+                    <p>Sistema integral de gestión de viajes aéreos</p>
+                    <p class="footer-authors">Desarrollado por:<br>
+                    Felipe Osorio Restrepo<br>
+                    Juan Felipe Antury<br>
+                    Kevin Santiago Porras Cabrejo</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Reserva de Vuelos</a></li>
+                        <li><a href="#">Consulta de Rutas</a></li>
+                        <li><a href="#">Gestión de Reservas</a></li>
+                        <li><a href="#">API para Agencias</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Soporte</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Centro de Ayuda</a></li>
+                        <li><a href="#">Términos y Condiciones</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>Email: info@rapidoochoa.com</p>
+                    <p>Tel: +57 300 123 4567</p>
+                    <p>Medellín, Antioquia, Colombia</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 RápidoOchoa. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
